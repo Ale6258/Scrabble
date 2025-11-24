@@ -1,0 +1,33 @@
+body {
+    background-color: rgb(181,227,190); 
+    font-family: Bookman Old Style; 
+    font-size: medium;
+}
+h1 {
+    font-size: x-large; 
+    color: rgb(21,105,21); 
+    text-align: center;
+}
+h2 {
+    font-size: large;
+    color: rgb(51,46,26);
+    padding-left: 15px;
+}
+p, ul,li,td {
+    color: rgb(39,21,8); 
+	padding-left : 40px ;
+}
+#img1{
+	text-align: center;
+}
+#pied{
+	color: rgb(255,255,255);
+	text-align : center;
+}
+footer{
+	background-color : rgb(21,105,21);
+	padding : 5px;
+	color : #fff;
+	justify-content : center;
+}
+	
